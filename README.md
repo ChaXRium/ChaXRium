@@ -1,4 +1,4 @@
-<img src="github.png" alt="GitHub Banner" width="100%" height="60%" />
+![Dancing ASCII kitten](./scuba-cat-ascii.svg)
 
 # Hello World!👋🏼:
 🛜 currently working on our company [webpage](https://chaxrium.github.io/Nova-web/)<br>👨🏼‍🎓 studying Artificial Intelligence at NSBM Green UNI Sri Lanka/ Plymouth Uni UK<br>🎬 just started out with my unstoppable journey <i></i>
